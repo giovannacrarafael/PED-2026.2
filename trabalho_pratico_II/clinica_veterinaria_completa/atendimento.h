@@ -6,14 +6,14 @@
 #define MAX_FILA 100 // quantidade reservada de atendimentos por dia
 
 typedef enum SituacaoAtendimento {
-    AGUARDANDO,
+    AGUARDANDO, // acrescentado pelo ChatGPT para auxiliar na programação .c
     REALIZADO,
     CANCELADO
 } SituacaoAtendimento;
 
 typedef struct Atendimento {
     int id_atendimento;
-    char cpf_vet[12]; // CPF com 11 digitos + terminador nulo
+    char cpf_vet[14]; // CPF com 14 digitos + terminador nulo
     int id_animal; // só o ID do animal já basta, pois as informações de cadastro estarão guardadas em Animal
     char observacao[101]; // para incluir o 0/
     DataHorario agendamento;
@@ -41,7 +41,7 @@ int excluir_atendimento(Fila *fila, int id_atendimento);
 
 /* Todas as demais funções são do tipo int porque retornam ou 0, para falha, ou 1, para sucesso. */
 
-// Operacoes complementares da fila
+// Operacoes complementares da fila - sugestão e implementação do ChatGPT
 int chamar_proximo_atendimento(Fila *fila, Atendimento *atendimento);
 void listar_fila(const Fila *fila);
 void exibir_atendimento(const Atendimento *atendimento);

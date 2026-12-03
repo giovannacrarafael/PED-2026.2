@@ -3,6 +3,9 @@
 
 #include <stdio.h>
 
+//as validações de data e horário estão neste arquivo criado pelo Chat-GPT. 
+//Na versão antiga do header, essas funções não tinham sido previstas, mas foram aceitas como sugestão, devido à validação dos dados.
+
 static int bissexto(int ano) {
     return (ano % 400 == 0) || (ano % 4 == 0 && ano % 100 != 0);
 }

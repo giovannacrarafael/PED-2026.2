@@ -3,7 +3,7 @@
 
 #include <stdio.h>
 
-void inicializar_fila(Fila *fila) {
+void inicializar_fila(Fila *fila) { //tem que iniciar a fila primeiro
     if (fila == NULL) return;
     fila->inicio = 0;
     fila->fim = 0;

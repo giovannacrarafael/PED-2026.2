@@ -44,6 +44,8 @@ void consultar_historico(const NoHistorico *inicio, int id_animal) {
     if (encontrados == 0) puts("Nenhum atendimento finalizado encontrado.");
 }
 
+// puts() serve para imprimir strings na tela, semelhante ao printf. adiciona \0 automaticamente ao final da string, mas não exibe variáveis formatadas, tipo %d, %s, %f.
+
 void liberar_historico(NoHistorico **inicio) {
     if (inicio == NULL) return;
     while (*inicio != NULL) {
@@ -51,4 +53,6 @@ void liberar_historico(NoHistorico **inicio) {
         *inicio = antigo->proximo;
         free(antigo);
     }
-}
+} // histórico tem alocação dinâmica, então libera a memória ao final
+
+

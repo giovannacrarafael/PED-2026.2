@@ -100,7 +100,7 @@ int cadastro_situacao_animal(Animal animais[], int quantidade, int id, Situacao 
 int atualizacao_cadastro_animal(Animal animais[], int quantidade, int id);
 int excluir_animal(Animal animais[], int *quantidade, int id); // o ponteiro em quantidade permite decremento de animais da lista
 
-// Funcoes auxiliares de exibicao
+// Funcoes auxiliares de exibicao - sugestão e implantação do CHAT-GPT
 void listar_animais(const Animal animais[], int quantidade);
 void exibir_animal(const Animal *animal);
 const char *nome_situacao_animal(Situacao situacao);

@@ -15,9 +15,10 @@ void consultar_historico (const NoHistorico *inicio, int id_animal); // a funç�
 
 // É interessante manter o const quando a função for somente para consulta, a fim de impedir a modificação dos dados 
 
-int registrar_historico(NoHistorico **inicio, Atendimento atendimento);
+// funções sugeridas e implementadas pelo Chat-GPT para operar a parte do histórico
+int registrar_historico(NoHistorico **inicio, Atendimento atendimento); //alocação dinâmica para lista encadeada
 int existe_atendimento_historico(const NoHistorico *inicio, int id_atendimento);
 int existe_animal_historico(const NoHistorico *inicio, int id_animal);
-void liberar_historico(NoHistorico **inicio);
+void liberar_historico(NoHistorico **inicio); //liberação da memória
 
 #endif

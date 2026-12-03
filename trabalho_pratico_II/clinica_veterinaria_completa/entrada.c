@@ -2,12 +2,15 @@
 
 #include <ctype.h>
 #include <errno.h>
-#include <limits.h>
+#include <limits.h> // define os valores mínimos e máximos que os tipos inteiros podem armazenar.
+//se o usuário digitar, por exemplo, 999999999999, ultrapassa o limite de números inteiros disponível no limits.
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
 #define TAMANHO_ENTRADA 512
+
+// entrada.c recebe e valida os dados digitados pelo usuário no terminal, para não precisar repetir em cada .c
 
 /* fgets evita problemas comuns de scanf, como deixar '\n' no buffer. */
 static int obter_linha(char linha[], size_t capacidade) {
@@ -86,8 +89,8 @@ int ler_texto(const char *mensagem, char *destino, size_t capacidade, int obriga
 }
 
 int cpf_formato_valido(const char *cpf) {
-    if (cpf == NULL || strlen(cpf) != 11) return 0;
-    for (int i = 0; i < 11; i++) {
+    if (cpf == NULL || strlen(cpf) != 14) return 0; // alterei de 11 para 14, devido aos dígitos
+    for (int i = 0; i < 14; i++) {
         if (!isdigit((unsigned char)cpf[i])) return 0;
     }
     /* Verifica somente formato, nao digitos verificadores. */

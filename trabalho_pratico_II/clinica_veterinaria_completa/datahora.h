@@ -20,10 +20,14 @@ typedef struct DataHorario {
     Hora horario;
 } DataHorario;
 
+//funções acrescentadas pelo Chat-GPT para trabalhar com o header datahora.
+
 int data_valida(Data data);
 int hora_valida(Hora hora);
 int data_horario_valido(DataHorario data_horario);
 int ler_data(Data *data);
 int ler_data_horario(DataHorario *data_horario);
+
+//tais funções ajudam a validar os dados, evitando erros.
 
 #endif
