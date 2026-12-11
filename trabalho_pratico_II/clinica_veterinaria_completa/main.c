@@ -214,7 +214,7 @@ static void ver_historico(void) {
     consultar_historico(historico, id);
 }
 
-static void mostrar_menu(void) {
+static void mostrar_menu(void) { // existe uma camada de interface do usuário
     puts("\n========== CLINICA VETERINARIA ==========");
     puts(" 1 - Cadastrar animal");
     puts(" 2 - Listar animais");
@@ -265,3 +265,6 @@ int main(void) {
     puts("Entrada encerrada. Dados em memoria foram descartados.");
     return 0;
 }
+
+
+/* TIVE QUE USAR O COMANDO gcc -std=c11 -Wall -Wextra main.c animal.c atendimento.c historico.c datahora.c entrada.c -o clinica.exe PARA COMPILAR TODOS OS ARQUIVOS .C*/
